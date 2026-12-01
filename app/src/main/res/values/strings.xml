@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Dragon Ball</string>
+
+    <string name="solicitar_titulo">Solicitar</string>
+    <string name="solicitar_subtitulo">Elige lo que necesitas para tu entrenamiento:</string>
+    <string name="opcion">Opción</string>
+    <string name="solicitar">Solicitar</string>
+
+    <string name="comprar_figuras_titulo">Comprar figuras</string>
+    <string name="comprar_figuras_subtitulo">Lleva a tu guerrero favorito a casa:</string>
+    <string name="figura">Figura</string>
+    <string name="cantidad_label">Cantidad (1 a 10)</string>
+    <string name="cantidad_hint">Cantidad</string>
+    <string name="cantidad_inicial">1</string>
+    <string name="total_cero">Total: $0</string>
+    <string name="comprar">Comprar</string>
+</resources>

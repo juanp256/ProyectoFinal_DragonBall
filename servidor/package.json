@@ -1,0 +1,12 @@
+{
+  "name": "dragonball-api",
+  "version": "1.0.0",
+  "description": "API de la app DragonBallApp (login, registro y solicitudes)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
